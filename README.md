@@ -16,5 +16,9 @@ Python · pandas · NumPy · Plotly · yfinance · Google Colab
 1. Open `markowitz_monte_carlo.ipynb` in Google Colab
 2. Runtime → Run all
 
+## Web app (Streamlit)
+`app.py` turns the notebook logic into a web app (free tier + paid access code).
+Run locally with `streamlit run app.py`. Deploy and payment setup: see `DEPLOY.md`.
+
 ## Author
 Santiago Fernández · Financial Analyst · MSc Financial Engineering
